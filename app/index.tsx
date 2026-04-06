@@ -10,7 +10,7 @@ export default function Index() {
         backgroundColor: "plum"
       }}
     >
-      <Text>Hello World</Text>
+      <Text className="text-3xl">Hello World</Text>
     </View>
   );
 }
